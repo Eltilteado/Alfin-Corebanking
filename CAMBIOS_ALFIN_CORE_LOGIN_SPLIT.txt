@@ -1,0 +1,13 @@
+Cambios realizados en esta versión:
+
+- Se ajustó la pantalla principal del Core Banking para que tenga un diseño dividido como el ejemplo enviado:
+  panel izquierdo fijo con login y fondo derecho con la agencia Alfin.
+- Se mantuvo la paleta Alfin: naranja como color principal y morado como acento.
+- Se conservó la imagen de agencia en public/assets/core/alfin-agencia-login.jpg.
+- Se conservó el logo Alfin en public/assets/core/alfin-logo.png.
+- No se modificaron rutas, servicios, hooks, endpoints, backend ni lógica de autenticación.
+- Se validó compilación con npm run build.
+
+Archivos modificados visualmente:
+- src/pages/HomePage.jsx
+- src/styles/home.css

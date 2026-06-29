@@ -1,0 +1,11 @@
+Cambios visuales aplicados:
+- Se agregó el logo real de Alfin en public/assets/core/alfin-logo.png.
+- Se agregó la imagen de agencia como fondo del login en public/assets/core/alfin-agencia-login.jpg.
+- Se agregó favicon en public/favicon.png.
+- Se actualizó el título del sitio a "Alfin Core — Banca Interna".
+- Se rediseñó solo la pantalla de login con panel izquierdo y fondo de agencia.
+- Se ajustó el componente Logo.jsx para usar el logo real.
+- No se modificaron rutas, servicios, hooks, endpoints ni lógica conectada al backend.
+
+Validación:
+- npm run build ejecutado correctamente antes de empaquetar.
